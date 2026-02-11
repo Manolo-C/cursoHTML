@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Mi primer documento HTML</title>
+    <link rel="stylesheet" href="miPrimerCss.css" />
+    <link rel="icon" type="image/x-icon" href="./elements/favicon.ico">
+</head>
+<html lang="es-AR">
+
+<body>
+    <header class="header">
+        <h1>HTML</h1>
+        <div class="divBotonesHeader">
+            <button class="botonHeader" onclick="mostrarSeccion('inicio')">INICIO</button>
+            <button class="botonHeader" onclick="mostrarSeccion('secciones')">SECCIONES</button>
+            <button class="botonHeader" onclick="mostrarSeccion('descargar')">DESCARGAR</button>
+            <button class="botonHeader" onclick="mostrarSeccion('sobreMi')">SOBRE MI</button>
+        </div>
+    </header>
+    <!--Haremos un sistema de navegación interna tipo SPA (Single Page Application)-->
+    <main class="secciones">
+
+        <section id="inicio" class="seccion activa">
+            <div class="contenedorImagenTexto">
+                <img src="./elements/fondoHTML2Recortado.jpg" alt="Codigo html">
+                <h1 class="textoDeImagen">HTML: HyperText Markup Language</h1>
+            </div>
+            <p> Esta pagina es una práctica de HTML (HyperText Markup Language), para visualizar el resultado del código
+                disponible para descargar, en el repositorio de GitHub.<br>El orden de las secciones se inspira de "HTML
+                Tutorial" en <a style="text-decoration: underline; color: white;"
+                    href="https://www.w3schools.com/html/default.asp" target="_blank">W3School</a>.</p>
+        </section>
+
+        <section id="secciones" class="seccion">
+            <h1>Secciones</h1>
+            <p>Contenido educativo.</p>
+        </section>
+
+        <section id="descargar" class="seccion">
+            <div class="contenedor-descarga">
+
+                <img src="./elements/GitHub_Invertocat_White_Clearspace.png" alt="Icono GitHub" class="img-github">
+
+                <div class="info-descarga">
+                    <p>
+                        Accede al repositorio de este proyecto, el código de esta misma página,
+                        para visualizarlo en acción.
+                    </p>
+
+                    <a href="#" class="boton-verde">Ver Repositorio</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobreMi" class="seccion">
+            <h1>Sobre mí</h1>
+            <p>Información personal.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+<p class="creadoPor">@manuu.carde @versor.3d</p>
+
+</html>
